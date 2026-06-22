@@ -1,7 +1,7 @@
 export interface LoginPayload {
   username: string;
   password: string;
-  type: "Admin";
+  type: "Admin" | "SuperAdmin";
   rememberMe: boolean;
 }
 

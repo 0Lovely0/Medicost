@@ -142,3 +142,4 @@ C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\refint\Medicost
 C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\MedicostReact.Server.pdb
 C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\MedicostReact.Server.genruntimeconfig.cache
 C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\ref\MedicostReact.Server.dll
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\MedicostReact.Server.sourcelink.json

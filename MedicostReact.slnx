@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="medicostreact.client/medicostreact.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="MedicostReact.Server/MedicostReact.Server.csproj" />
+</Solution>

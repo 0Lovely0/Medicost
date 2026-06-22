@@ -1,0 +1,2 @@
+D:\projects\MedicostReact\medicostreact.client\obj\Debug\medicostreact.client.esproj.CoreCompileInputs.cache
+C:\project 2\MedicostReact\medicostreact.client\obj\Debug\medicostreact.client.esproj.CoreCompileInputs.cache

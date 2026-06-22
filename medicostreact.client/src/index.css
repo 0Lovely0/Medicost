@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors */
+  --color-brand-navy: #00314a;
+  --color-brand-red: #d90429;
+  --color-brand-cream: #fffdd0;
+
+  /* Supporting Colors */
+  --color-brand-light: #e2e8f0;
+
+  /* Backgrounds */
+  --color-background: #ffffff;
+  --color-surface: #fffdf9;
+
+  /* Text */
+  --color-text-primary: #1e293b;
+  --color-text-secondary: #64748b;
+}
+
+@layer base {
+  body {
+    @apply m-0 bg-white text-slate-800 font-sans;
+  }
+}
+
+@layer utilities {
+  .nav-link-hover {
+    @apply text-white/90 hover:text-[var(--color-brand-cream)] hover:underline underline-offset-8 transition-all duration-300 whitespace-nowrap;
+  }
+
+  .section-padding {
+    @apply px-6 md:px-10 lg:px-16;
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-xl;
+  }
+
+  .btn-primary {
+    @apply bg-[var(--color-brand-navy)] text-white px-6 py-3 rounded-xl font-semibold transition-all duration-300 hover:opacity-90;
+  }
+
+  .btn-secondary {
+    @apply bg-[var(--color-brand-red)] text-white px-6 py-3 rounded-xl font-semibold transition-all duration-300 hover:opacity-90;
+  }
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

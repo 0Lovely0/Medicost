@@ -1,0 +1,10 @@
+{
+"SpaProxyServer": {
+"ServerUrl": "https://localhost:60682",
+"RedirectUrl": "",
+"LaunchCommand": "npm run dev",
+"WorkingDirectory": "C:\\project 2\\MedicostReact\\MedicostReact.Server\\..\\medicostreact.client\\",
+"MaxTimeoutInSeconds": "120",
+"KeepRunning": "false"
+}
+}

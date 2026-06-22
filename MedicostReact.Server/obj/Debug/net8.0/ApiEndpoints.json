@@ -1,0 +1,2240 @@
+[
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "CreateClientService",
+    "RelativePath": "api/admin/client-service/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.ClientServiceRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "DeleteClientService",
+    "RelativePath": "api/admin/client-service/delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetClientServices",
+    "RelativePath": "api/admin/client-service/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "UpdateClientService",
+    "RelativePath": "api/admin/client-service/update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.ClientServiceRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "CreateClient",
+    "RelativePath": "api/admin/client/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.ClientRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "DeleteClient",
+    "RelativePath": "api/admin/client/delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetClients",
+    "RelativePath": "api/admin/client/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "UpdateClient",
+    "RelativePath": "api/admin/client/update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.ClientRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetCommissionById",
+    "RelativePath": "api/admin/commission/{commissionId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "commissionId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "CreateCommission",
+    "RelativePath": "api/admin/commission/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.CommissionRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "DeleteCommission",
+    "RelativePath": "api/admin/commission/delete/{commissionId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "commissionId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetCommissionsByLeadId",
+    "RelativePath": "api/admin/commission/lead/{leadId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "leadId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetCommissions",
+    "RelativePath": "api/admin/commission/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "UpdateCommissionStatus",
+    "RelativePath": "api/admin/commission/status",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.CommissionRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetDashboard",
+    "RelativePath": "api/admin/dashboard",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "DeleteEstimate",
+    "RelativePath": "api/admin/deleteestimates/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "CreateEstimate",
+    "RelativePath": "api/admin/estimates",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.EstimateRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetEstimateById",
+    "RelativePath": "api/admin/estimates/{estimateId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "estimateId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetEstimateByLeadId",
+    "RelativePath": "api/admin/estimates/lead/{leadId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "leadId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetEstimatesByStatus",
+    "RelativePath": "api/admin/estimates/status/{status}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "status",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetEstimates",
+    "RelativePath": "api/admin/getallestimates",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "CreateHospitalProcedureMapping",
+    "RelativePath": "api/admin/hospital-procedure/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.HospitalProcedureMappingRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "DeleteHospitalProcedureMapping",
+    "RelativePath": "api/admin/hospital-procedure/delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetHospitalProcedureMappings",
+    "RelativePath": "api/admin/hospital-procedure/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetInquiryById",
+    "RelativePath": "api/admin/inquiry/{inquiryId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "inquiryId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetInquiriesByClientId",
+    "RelativePath": "api/admin/inquiry/client/{clientId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "clientId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "CreateInquiry",
+    "RelativePath": "api/admin/inquiry/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.InquiryRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetInquiries",
+    "RelativePath": "api/admin/inquiry/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "UpdateInquiryStatus",
+    "RelativePath": "api/admin/inquiry/status",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.InquiryRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetLeadById",
+    "RelativePath": "api/admin/lead/{leadId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "leadId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetLeadNotes",
+    "RelativePath": "api/admin/lead/{leadId}/notes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "leadId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "AssignHospital",
+    "RelativePath": "api/admin/lead/assign-hospital",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.HospitalAssignmentRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "CreateLead",
+    "RelativePath": "api/admin/lead/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.LeadRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "DeleteLead",
+    "RelativePath": "api/admin/lead/delete/{leadId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "leadId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "UpdateHospitalAssignment",
+    "RelativePath": "api/admin/lead/hospital-assignment",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.HospitalAssignmentRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "DeleteHospitalAssignment",
+    "RelativePath": "api/admin/lead/hospital-assignment/{assignmentId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "assignmentId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetHospitalAssignments",
+    "RelativePath": "api/admin/lead/hospital-assignments",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "leadId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "hospitalId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetLeadsByHospital",
+    "RelativePath": "api/admin/lead/hospital/{hospitalId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "hospitalId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetLeads",
+    "RelativePath": "api/admin/lead/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "CreateLeadNote",
+    "RelativePath": "api/admin/lead/note",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.LeadNoteRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "DeleteLeadNote",
+    "RelativePath": "api/admin/lead/note/{noteId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "noteId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "UpdateLeadStatus",
+    "RelativePath": "api/admin/lead/status",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.LeadRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetLeadsByStatus",
+    "RelativePath": "api/admin/lead/status/{status}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "status",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetMedicalDocumentById",
+    "RelativePath": "api/admin/medical-document/{documentId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "documentId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "DeleteMedicalDocument",
+    "RelativePath": "api/admin/medical-document/delete/{documentId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "documentId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetMedicalDocuments",
+    "RelativePath": "api/admin/medical-document/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "inquiryId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "ReviewMedicalDocument",
+    "RelativePath": "api/admin/medical-document/review",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.MedicalDocumentReviewRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "UploadMedicalDocument",
+    "RelativePath": "api/admin/medical-document/upload",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "InquiryId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "AccessLevel",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "File",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "FileName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "FileUrl",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "FileType",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetNotifications",
+    "RelativePath": "api/admin/notification/list/{userId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "MarkNotificationRead",
+    "RelativePath": "api/admin/notification/read/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetPackageModerations",
+    "RelativePath": "api/admin/package-moderation/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "ReviewPackage",
+    "RelativePath": "api/admin/package-moderation/review",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.PackageModerationRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "CreatePackage",
+    "RelativePath": "api/admin/package/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.PackageRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "DeletePackage",
+    "RelativePath": "api/admin/package/delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetPackages",
+    "RelativePath": "api/admin/package/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "UpdatePackage",
+    "RelativePath": "api/admin/package/update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.PackageRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "CreateProcedureExclusion",
+    "RelativePath": "api/admin/procedure-exclusion/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.ProcedureExclusionRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "DeleteProcedureExclusion",
+    "RelativePath": "api/admin/procedure-exclusion/delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetProcedureExclusions",
+    "RelativePath": "api/admin/procedure-exclusion/list/{procedureId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "procedureId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "UpdateProcedureExclusion",
+    "RelativePath": "api/admin/procedure-exclusion/update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.ProcedureExclusionRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "CreateProcedureFaq",
+    "RelativePath": "api/admin/procedure-faq/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.ProcedureFaqRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "DeleteProcedureFaq",
+    "RelativePath": "api/admin/procedure-faq/delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetProcedureFaqs",
+    "RelativePath": "api/admin/procedure-faq/list/{procedureId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "procedureId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "UpdateProcedureFaq",
+    "RelativePath": "api/admin/procedure-faq/update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.ProcedureFaqRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "CreateProcedureInclusion",
+    "RelativePath": "api/admin/procedure-inclusion/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.ProcedureInclusionRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "DeleteProcedureInclusion",
+    "RelativePath": "api/admin/procedure-inclusion/delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetProcedureInclusions",
+    "RelativePath": "api/admin/procedure-inclusion/list/{procedureId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "procedureId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "UpdateProcedureInclusion",
+    "RelativePath": "api/admin/procedure-inclusion/update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.ProcedureInclusionRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetProcedureById",
+    "RelativePath": "api/admin/procedure/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "CreateProcedure",
+    "RelativePath": "api/admin/procedure/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.ProcedureRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "DeleteProcedure",
+    "RelativePath": "api/admin/procedure/delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetProcedures",
+    "RelativePath": "api/admin/procedure/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "UpdateProcedure",
+    "RelativePath": "api/admin/procedure/update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.ProcedureRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "CreateRole",
+    "RelativePath": "api/admin/role/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.RoleRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "DeleteRole",
+    "RelativePath": "api/admin/role/delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetRoles",
+    "RelativePath": "api/admin/role/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "UpdateRole",
+    "RelativePath": "api/admin/role/update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.RoleRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "CreateServiceCategory",
+    "RelativePath": "api/admin/service-category/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.ServiceCategoryRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "DeleteServiceCategory",
+    "RelativePath": "api/admin/service-category/delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetServiceCategories",
+    "RelativePath": "api/admin/service-category/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "UpdateServiceCategory",
+    "RelativePath": "api/admin/service-category/update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.ServiceCategoryRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "CreateService",
+    "RelativePath": "api/admin/service/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.ServiceRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "DeleteService",
+    "RelativePath": "api/admin/service/delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "GetServices",
+    "RelativePath": "api/admin/service/list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "UpdateService",
+    "RelativePath": "api/admin/service/update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.ServiceRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AdminController",
+    "Method": "UpdateEstimateStatus",
+    "RelativePath": "api/admin/updateestimates/status",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.EstimateRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AuthController",
+    "Method": "AdminLogin",
+    "RelativePath": "api/auth/admin-login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.LoginRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AuthController",
+    "Method": "ClientLogin",
+    "RelativePath": "api/auth/client-login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.LoginRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AuthController",
+    "Method": "ForgotPassword",
+    "RelativePath": "api/auth/forgot-password",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.ForgotPasswordRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.AuthController",
+    "Method": "ResetPassword",
+    "RelativePath": "api/auth/reset-password",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Request.ResetPasswordRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.ClientController",
+    "Method": "GetHospital",
+    "RelativePath": "api/client/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.ClientController",
+    "Method": "GetPackages",
+    "RelativePath": "api/client/clientpackages",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "packageId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "serviceId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.ClientController",
+    "Method": "GetPackage",
+    "RelativePath": "api/client/clientpackages/{packageId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "packageId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.ClientController",
+    "Method": "GetDocuments",
+    "RelativePath": "api/client/documents",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.ClientController",
+    "Method": "UploadDocuments",
+    "RelativePath": "api/client/documents",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "DocumentNames",
+        "Type": "System.Collections.Generic.List\u00601[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Documents",
+        "Type": "System.Collections.Generic.List\u00601[[Microsoft.AspNetCore.Http.IFormFile, Microsoft.AspNetCore.Http.Features, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.ClientController",
+    "Method": "DeleteDocument",
+    "RelativePath": "api/client/documents/{documentId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "documentId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.ClientController",
+    "Method": "GetHospitals",
+    "RelativePath": "api/client/hospitallist",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "country",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "serviceId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.ClientController",
+    "Method": "GetProfile",
+    "RelativePath": "api/client/profile",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.ClientController",
+    "Method": "CreateProfile",
+    "RelativePath": "api/client/profile",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ProfileId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "FullName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Slug",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Bio",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Phone",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Email",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "MapUrl",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "WorkingHours",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "EstablishYear",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Logo",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalCredentialBody",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalOwnership",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalBedsNo",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalEmergencyAvailable",
+        "Type": "System.Nullable\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalAmbulanceService",
+        "Type": "System.Nullable\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalSpecializedDepartment",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalDoctorsNo",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalEducationalQualification",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalInsuranceAccepted",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalPhone1",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalPhone2",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalMail",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalCity",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalState",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalCountry",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalMedicalSystem",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalCare",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalAccommodation",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalInternationalPatientService",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ClinicalLabId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "ClinicalLabType",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ClinicalAccreditationBodies",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ClinicalLabOwnership",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ClinicalSampleService",
+        "Type": "System.Nullable\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "ClinicalStaffCount",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ClinicalSpecializedDepartment",
+        "Type": "System.Nullable\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "DiagnosticId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "DiagnosticType",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "DiagnosticImagingAvailable",
+        "Type": "System.Nullable\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "DiagnosticMachineDetails",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "DiagnosticEmergencyScan",
+        "Type": "System.Nullable\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "DiagnosticOwnership",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "DoctorId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "DoctorName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "DoctorQualification",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "DoctorSpecialization",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "DoctorExperience",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "DoctorMedicalRegNo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "DoctorFee",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "DoctorOnlineAppointment",
+        "Type": "System.Nullable\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "DoctorLanguage",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.ClientController",
+    "Method": "UpdateProfile",
+    "RelativePath": "api/client/profile",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ProfileId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "FullName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Slug",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Bio",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Phone",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Email",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "MapUrl",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "WorkingHours",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "EstablishYear",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Logo",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalCredentialBody",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalOwnership",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalBedsNo",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalEmergencyAvailable",
+        "Type": "System.Nullable\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalAmbulanceService",
+        "Type": "System.Nullable\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalSpecializedDepartment",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalDoctorsNo",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalEducationalQualification",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalInsuranceAccepted",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalPhone1",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalPhone2",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalMail",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalCity",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalState",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalCountry",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalMedicalSystem",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalCare",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalAccommodation",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HospitalInternationalPatientService",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ClinicalLabId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "ClinicalLabType",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ClinicalAccreditationBodies",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ClinicalLabOwnership",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ClinicalSampleService",
+        "Type": "System.Nullable\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "ClinicalStaffCount",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ClinicalSpecializedDepartment",
+        "Type": "System.Nullable\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "DiagnosticId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "DiagnosticType",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "DiagnosticImagingAvailable",
+        "Type": "System.Nullable\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "DiagnosticMachineDetails",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "DiagnosticEmergencyScan",
+        "Type": "System.Nullable\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "DiagnosticOwnership",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "DoctorId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "DoctorName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "DoctorQualification",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "DoctorSpecialization",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "DoctorExperience",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "DoctorMedicalRegNo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "DoctorFee",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "DoctorOnlineAppointment",
+        "Type": "System.Nullable\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "DoctorLanguage",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.ClientController",
+    "Method": "DeleteProfile",
+    "RelativePath": "api/client/profile",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.ClientController",
+    "Method": "GetServices",
+    "RelativePath": "api/client/services",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.ClientController",
+    "Method": "CreateService",
+    "RelativePath": "api/client/services",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "service_id",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "client_service_cat",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "client_service",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "client_service_title",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "client_service_des",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "client_service_date",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "client_service_image",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.ClientController",
+    "Method": "UpdateService",
+    "RelativePath": "api/client/services",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "service_id",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "client_service_cat",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "client_service",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "client_service_title",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "client_service_des",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "client_service_date",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "client_service_image",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.ClientController",
+    "Method": "DeleteService",
+    "RelativePath": "api/client/services/{serviceId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "serviceId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.HospitalController",
+    "Method": "AssignedLeads",
+    "RelativePath": "api/hospital/assigned-leads",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.HospitalController",
+    "Method": "GetAssignedProcedures",
+    "RelativePath": "api/hospital/assigned-procedures",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.HospitalController",
+    "Method": "Dashboard",
+    "RelativePath": "api/hospital/dashboard",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MedicostReact.Server.Controllers.HospitalController",
+    "Method": "RespondToLead",
+    "RelativePath": "api/hospital/lead/{assignmentId}/respond",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "assignmentId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "MedicostReact.Server.DTOs.Response.HospitalResponse\u002BHospitalLeadRespondRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

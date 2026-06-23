@@ -1,0 +1,145 @@
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\spa.proxy.json
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\appsettings.Development.json
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\appsettings.json
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\MedicostReact.Server.staticwebassets.runtime.json
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\MedicostReact.Server.staticwebassets.endpoints.json
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\MedicostReact.Server.exe
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\MedicostReact.Server.deps.json
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\MedicostReact.Server.runtimeconfig.json
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\MedicostReact.Server.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\MedicostReact.Server.pdb
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Dapper.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Google.Protobuf.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\K4os.Compression.LZ4.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\K4os.Compression.LZ4.Streams.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\K4os.Hash.xxHash.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Microsoft.AspNetCore.SpaProxy.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\MySql.Data.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\BouncyCastle.Crypto.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\ZstdSharp.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\runtimes\win-x64\native\comerr64.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\runtimes\win-x64\native\gssapi64.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\runtimes\win-x64\native\k5sprt64.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\runtimes\win-x64\native\krb5_64.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\runtimes\win-x64\native\krbcc64.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+D:\projects\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+D:\projects\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\MedicostReact.Server.csproj.AssemblyReference.cache
+D:\projects\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\spa.proxy.json
+D:\projects\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\projects\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\MedicostReact.Server.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\MedicostReact.Server.AssemblyInfoInputs.cache
+D:\projects\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\MedicostReact.Server.AssemblyInfo.cs
+D:\projects\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\MedicostReact.Server.csproj.CoreCompileInputs.cache
+D:\projects\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\MedicostReact.Server.MvcApplicationPartsAssemblyInfo.cs
+D:\projects\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\MedicostReact.Server.MvcApplicationPartsAssemblyInfo.cache
+D:\projects\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\projects\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\projects\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\projects\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\scopedcss\bundle\MedicostReact.Server.styles.css
+D:\projects\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\staticwebassets.build.json
+D:\projects\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\projects\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\staticwebassets.development.json
+D:\projects\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\projects\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\swae.build.ex.cache
+D:\projects\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\projects\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\Medicost.305A77D9.Up2Date
+D:\projects\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\MedicostReact.Server.dll
+D:\projects\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\refint\MedicostReact.Server.dll
+D:\projects\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\MedicostReact.Server.pdb
+D:\projects\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\MedicostReact.Server.genruntimeconfig.cache
+D:\projects\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\ref\MedicostReact.Server.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\spa.proxy.json
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\appsettings.Development.json
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\appsettings.json
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\MedicostReact.Server.staticwebassets.runtime.json
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\MedicostReact.Server.staticwebassets.endpoints.json
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\MedicostReact.Server.exe
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\MedicostReact.Server.deps.json
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\MedicostReact.Server.runtimeconfig.json
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\MedicostReact.Server.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\MedicostReact.Server.pdb
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Dapper.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Google.Protobuf.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\K4os.Compression.LZ4.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\K4os.Compression.LZ4.Streams.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\K4os.Hash.xxHash.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Microsoft.AspNetCore.SpaProxy.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\MySql.Data.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\BouncyCastle.Crypto.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\ZstdSharp.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\runtimes\win\lib\netcoreapp3.0\Microsoft.Win32.SystemEvents.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\runtimes\win-x64\native\comerr64.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\runtimes\win-x64\native\gssapi64.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\runtimes\win-x64\native\k5sprt64.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\runtimes\win-x64\native\krb5_64.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\runtimes\win-x64\native\krbcc64.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\runtimes\win\lib\netcoreapp3.0\System.Drawing.Common.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+C:\project 2\MedicostReact\MedicostReact.Server\bin\Debug\net8.0\runtimes\win\lib\netcoreapp3.0\System.Windows.Extensions.dll
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\MedicostReact.Server.csproj.AssemblyReference.cache
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\spa.proxy.json
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\MedicostReact.Server.GeneratedMSBuildEditorConfig.editorconfig
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\MedicostReact.Server.AssemblyInfoInputs.cache
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\MedicostReact.Server.AssemblyInfo.cs
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\MedicostReact.Server.csproj.CoreCompileInputs.cache
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\MedicostReact.Server.MvcApplicationPartsAssemblyInfo.cs
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\MedicostReact.Server.MvcApplicationPartsAssemblyInfo.cache
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\scopedcss\bundle\MedicostReact.Server.styles.css
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\staticwebassets.build.json
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\staticwebassets.development.json
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\swae.build.ex.cache
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\Medicost.305A77D9.Up2Date
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\MedicostReact.Server.dll
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\refint\MedicostReact.Server.dll
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\MedicostReact.Server.pdb
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\MedicostReact.Server.genruntimeconfig.cache
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\ref\MedicostReact.Server.dll
+C:\project 2\MedicostReact\MedicostReact.Server\obj\Debug\net8.0\MedicostReact.Server.sourcelink.json

@@ -16,6 +16,7 @@ namespace MedicostReact.Server.Repositories
         Task<bool> UpdateRoleAsync(RoleRequestDto request);
         Task<bool> DeleteRoleAsync(string id);
         Task<List<RoleResponseDto>> GetRolesAsync();
+        Task<List<PageResponseDto>> GetPagesAsync();
         #endregion
 
         #region Client CRUD

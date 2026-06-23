@@ -42,6 +42,9 @@ namespace MedicostReact.Server.Services
         public Task<List<RoleResponseDto>> GetRolesAsync()
             => _roleRepository.GetRolesAsync();
 
+        public async Task<List<PageResponseDto>> GetPagesAsync()
+            => await _roleRepository.GetPagesAsync();
+
         #endregion
 
         #region Client CRUD

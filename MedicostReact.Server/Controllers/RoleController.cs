@@ -90,7 +90,17 @@ namespace MedicostReact.Server.Controllers
 
             return Ok(new { success = true, data = result });
         }
+        [HttpGet("pages")]
+        public async Task<IActionResult> GetPages()
+        {
+            var result = await _roleService.GetPagesAsync();
 
+            return Ok(new
+            {
+                success = true,
+                data = result
+            });
+        }
         #endregion
 
         #region Client APIs

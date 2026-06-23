@@ -166,6 +166,34 @@ namespace MedicostReact.Server.Repositories
             return roles;
         }
 
+        public async Task<List<PageResponseDto>> GetPagesAsync()
+        {
+            var pages = new List<PageResponseDto>();
+
+            using var conn = (MySqlConnection)_dbFactory.CreateConnection();
+            await conn.OpenAsync();
+
+            using var cmd = new MySqlCommand("role_page_master_view", conn)
+            {
+                CommandType = CommandType.StoredProcedure
+            };
+
+            using var reader = await cmd.ExecuteReaderAsync();
+
+            while (await reader.ReadAsync())
+            {
+                pages.Add(new PageResponseDto
+                {
+                    PageId = Convert.ToInt32(reader["page_id"]),
+                    PageName = reader["page_name"]?.ToString() ?? "",
+                    PageLink = reader["page_link"]?.ToString() ?? "",
+                    PageIcon = reader["page_icon"]?.ToString() ?? "",
+                    PageType = reader["page_type"]?.ToString() ?? ""
+                });
+            }
+
+            return pages;
+        }
         #endregion
 
         #region Client CRUD

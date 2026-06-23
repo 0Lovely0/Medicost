@@ -6,7 +6,14 @@
         public string? RoleName { get; set; }
         public string? RoleStatus { get; set; }
     }
-
+    public class PageResponseDto
+    {
+        public int PageId { get; set; }
+        public string PageName { get; set; } = string.Empty;
+        public string PageLink { get; set; } = string.Empty;
+        public string PageIcon { get; set; } = string.Empty;
+        public string PageType { get; set; } = string.Empty;
+    }
     public class ClientResponseDto
     {
         public string? ClientId { get; set; }
